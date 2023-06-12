@@ -9,6 +9,6 @@ Das Spring-Framework ist eine der bekanntesten Bibliotheken für die Java-Progra
 - Die Architektur, die Sie verwenden werden (z.B. MVC, Data-JPA)
 - Die verwendeten Pakete
 
-![Screenshot von Spring initializr](https://raw.githubusercontent.com/wiki/adessoAG/Training-Spring-MVC-With-Angular/spring-initializr.png)
+![image](https://github.com/Satttoshi/github-wiki-generator/assets/109807794/25ffd374-7203-4997-89f4-3938909bc5c1)
 
 Das Tool generiert eine Zip-Datei, die Sie herunterladen können, die ein klares Projektgerüst enthält, das bereits einige Konfigurationen und Abhängigkeiten enthält. Auf diese Weise können Entwickler schnell und einfach mit der Entwicklung ihrer Anwendung beginnen, ohne viel Zeit damit verbringen zu müssen, das Projektgerüst von Grund auf neu zu erstellen.
