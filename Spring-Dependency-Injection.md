@@ -1,4 +1,4 @@
-## Hello World## Dependency Injection @Repository @Service @Autowire @Component
+Dependency Injection
 
 *Dependency Injection* ist ein Design Pattern, das die Abhängigkeiten von Objekten von der Erstellung auf die Konfigurationsebene verlagert. Dies kann durch die Nutzung von Annotationen wie *@Repository*, *@Service*, *@Autowire* oder *@Component* in der Java Programmierung erreicht werden.
 
