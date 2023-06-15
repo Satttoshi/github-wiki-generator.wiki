@@ -6,11 +6,11 @@ Exceptions, auch Ausnahmen genannt, sind Ereignisse, die während der Programmau
 
 Es gibt zwei Arten von Exceptions in Java: Checked und Unchecked.
 
-#### Checked Exceptions
+### Checked Exceptions
 
 Checked Exceptions sind die Exceptions, die vom Compiler des Java-Programms erzwungen werden und zur Compilezeit überprüft werden. Ein Beispiel für eine Checked Exception ist `FileNotFoundException`.
 
-#### Unchecked Exceptions
+### Unchecked Exceptions
 
 Unchecked Exceptions werden nicht vom Compiler erzwungen und werden zur Laufzeit behandelt. Beispiele für Unchecked Exceptions sind `NullPointerException` und `ArrayIndexOutOfBoundsException`.
 
